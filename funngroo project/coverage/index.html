@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <!-- SEO -->
+  <title>Funngro | Hire Smart Teen Talent</title>
+  <meta name="description" content="Hire talented teens for real-world projects with Funngro. Affordable, fast, and creative solutions.">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+  <style>
+    .glass {
+      backdrop-filter: blur(10px);
+      background: rgba(255,255,255,0.1);
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-br from-gray-900 to-gray-800 text-white">
+
+<!-- Scroll Progress -->
+<div id="progress" class="fixed top-0 left-0 h-1 bg-green-400 z-50"></div>
+
+<!-- Navbar -->
+<nav class="fixed w-full z-40 glass flex justify-between p-5">
+  <h1 class="text-2xl font-bold text-green-400">Funngro</h1>
+
+  <div class="hidden md:flex space-x-6">
+    <a href="#" class="hover:text-green-400">Home</a>
+    <a href="teen.html">Teen</a>
+  </div>
+
+  <button onclick="toggleDark()" class="bg-white text-black px-3 py-1 rounded">🌙</button>
+</nav>
+
+<!-- Hero -->
+<section class="h-screen flex flex-col justify-center items-center text-center">
+  <h2 class="text-6xl font-bold mb-6" data-aos="fade-up">
+    Hire Smart Teen Talent 🚀
+  </h2>
+  <p class="mb-6 text-lg" data-aos="fade-up">
+    Next-gen workforce for modern companies
+  </p>
+  <button class="bg-green-500 px-8 py-3 rounded-lg hover:scale-110 transition">
+    Get Started
+  </button>
+</section>
+
+<!-- Features -->
+<section class="p-10 grid md:grid-cols-3 gap-8">
+  <div class="glass p-6 rounded-xl" data-aos="zoom-in">
+    <h3 class="text-xl font-bold">Affordable</h3>
+    <p>Save cost with quality output</p>
+  </div>
+
+  <div class="glass p-6 rounded-xl" data-aos="zoom-in">
+    <h3 class="text-xl font-bold">Creative</h3>
+    <p>Young minds = fresh ideas</p>
+  </div>
+
+  <div class="glass p-6 rounded-xl" data-aos="zoom-in">
+    <h3 class="text-xl font-bold">Fast</h3>
+    <p>Quick delivery & execution</p>
+  </div>
+</section>
+
+<!-- Stats -->
+<section class="text-center p-10">
+  <h3 class="text-3xl mb-6">Our Impact</h3>
+  <div class="grid md:grid-cols-3 gap-6">
+    <div>
+      <h4 class="text-4xl">10K+</h4>
+      <p>Teens</p>
+    </div>
+    <div>
+      <h4 class="text-4xl">5K+</h4>
+      <p>Projects</p>
+    </div>
+    <div>
+      <h4 class="text-4xl">1K+</h4>
+      <p>Companies</p>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="text-center p-5 text-gray-400">
+  © 2026 Funngro Premium Clone 🚀
+</footer>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+AOS.init();
+
+// Scroll progress bar
+window.onscroll = () => {
+  let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+  let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  document.getElementById("progress").style.width = (winScroll / height) * 100 + "%";
+};
+
+// Dark mode toggle
+function toggleDark() {
+  document.body.classList.toggle("bg-white");
+  document.body.classList.toggle("text-black");
+}
+</script>
+
+</body>
+</html>
